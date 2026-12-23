@@ -1,0 +1,21 @@
+# React / Node
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# .NET
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+
+# Visual Studio
+.vscode/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

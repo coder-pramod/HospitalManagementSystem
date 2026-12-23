@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HMS.Data/HMS.Data.csproj" />
+  <Project Path="HMS.Repository/HMS.Repository.csproj" />
+  <Project Path="HMS/HMS.csproj" />
+</Solution>
